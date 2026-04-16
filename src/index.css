@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-headline: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  
+  --color-primary: #abc7ff;
+  --color-secondary: #abc7ff;
+  --color-surface: #10141a;
+  --color-surface-container: #1c2026;
+  --color-surface-container-low: #181c22;
+  --color-surface-container-high: #262a31;
+  --color-on-surface: #dfe2eb;
+  --color-on-surface-variant: #c4c6cf;
+}
+
+@layer base {
+  body {
+    @apply bg-surface text-on-surface font-body;
+  }
+}
+
+.hero-gradient {
+  background: linear-gradient(135deg, rgba(0, 27, 63, 0.4) 0%, rgba(16, 20, 26, 0.95) 100%);
+}
+
+.text-glow {
+  text-shadow: 0 0 20px rgba(171, 199, 255, 0.3);
+}
+
+.kinetic-border {
+  position: relative;
+}
+
+.kinetic-border::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 40px;
+  height: 2px;
+  background: #abc7ff;
+}
